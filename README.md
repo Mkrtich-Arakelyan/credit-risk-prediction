@@ -7,8 +7,8 @@ The objective is to classify loan applicants as either good credit risk or bad c
 
 ## Files
 
-* `credit\_risk\_notebook.ipynb` — Jupyter notebook containing the full implementation, preprocessing, model training, evaluation, and visualizations.
-* `Credit\_risk\_report.pdf` — written report explaining the dataset, preprocessing steps, implemented models, results, and conclusions.
+* `credit_risk_notebook.ipynb` — Jupyter notebook containing the full implementation, preprocessing, model training, evaluation, and visualizations.
+* `Credit_risk_report.pdf` — written report explaining the dataset, preprocessing steps, implemented models, results, and conclusions.
 
 ## Dataset
 
