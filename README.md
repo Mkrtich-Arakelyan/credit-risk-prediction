@@ -82,7 +82,7 @@ pip install numpy pandas matplotlib
 Then open and run the notebook:
 
 ```bash
-jupyter notebook credit\_risk\_notebook.ipynb
+jupyter notebook credit_risk_notebook.ipynb
 ```
 
 or open it directly in JupyterLab / VS Code.
@@ -92,7 +92,7 @@ or open it directly in JupyterLab / VS Code.
 The full written report is included as:
 
 ```text
-Credit\_risk\_report.pdf
+Credit_risk_report.pdf
 ```
 
 It contains a more detailed explanation of preprocessing, model implementation, hyperparameter choices, visualizations, confusion matrices, and final observations.
